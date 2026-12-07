@@ -4,6 +4,17 @@ A web application for managing insurance claims. Customers log in, view their po
 
 Built with Java 8, Servlets, JSP/JSTL, MySQL, Apache Tomcat 9 and Maven.
 
+ -Screenshots
+
+ Customer dashboard
+<img width="1221" height="792" alt="Screenshot 2026-12-07 123833" src="https://github.com/user-attachments/assets/5b5ef470-6499-4716-9edc-83d10a7693ac" />
+
+ Admin queue
+<img width="1327" height="411" alt="Screenshot 2026-12-07 123924" src="https://github.com/user-attachments/assets/c6bcc052-93e6-4fcc-b87d-6a7939ca61f2" />
+
+ Assessor decision
+ <img width="1507" height="665" alt="Screenshot 2026-12-07 124036" src="https://github.com/user-attachments/assets/eb015596-8f2d-419d-836b-1f86fc05038e" />
+
  Features
 
 - Registration and login with three roles: Customer, Admin and Assessor
